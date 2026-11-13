@@ -13,7 +13,7 @@ let package = Package(
     platforms: [ .iOS(.v17) ],
     products: [ .library(name: "AnvyxServiceKit", targets: ["AnvyxServiceKit"]) ],
     targets: [
-        .target(name: "AnvyxServiceKit", swiftSettings: concurrencyBaseline),
+        .target(name: "AnvyxServiceKit", resources: [.process("PrivacyInfo.xcprivacy")], swiftSettings: concurrencyBaseline),
         .testTarget(name: "AnvyxServiceKitTests", dependencies: ["AnvyxServiceKit"], swiftSettings: concurrencyBaseline),
     ]
 )
