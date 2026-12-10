@@ -37,7 +37,7 @@ Add `AnvyxServiceKit` to your target.
 import AnvyxServiceKit
 
 let analytics = CompositeAnalytics([ConsoleAnalytics()])
-analytics.track(AnalyticsEvent(name: "app_open"))
+analytics.log(AnalyticsEvent(name: "app_open"))
 ```
 
 ## Modules
